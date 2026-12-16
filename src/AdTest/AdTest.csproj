@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
-    <UserSecretsId>umbraco-cloud-d240bde0-6b87-459b-9c85-56d2c5358678</UserSecretsId>
+    <UserSecretsId>umbraco-cloud-7cf68425-243c-41c9-8c31-efb18ab2da48</UserSecretsId>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>

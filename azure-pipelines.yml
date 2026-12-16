@@ -1,5 +1,5 @@
 # Deploys this site to Umbraco Cloud: publishes and uploads it once, then deploys the same artifact to each environment in turn.
-# Written by the Umbraco CLI 0.2.1-alpha.26 on 16-12-2026 with "umbraco cloud pipelines create". It's a starting point: change it to fit your project.
+# Written by the Umbraco CLI 0.2.1-alpha.27.g83af7ef on 16-12-2026 with "umbraco cloud pipelines create". It's a starting point: change it to fit your project.
 # Before the first run, add the secret variable UMBRACO_CLOUD_API_KEY to the pipeline: the CI/CD API key from the Cloud Portal.
 
 # One run at a time: while a run is in progress, later pushes wait and then run together, instead of deploying over it.
@@ -7,14 +7,14 @@ trigger:
   batch: true
   branches:
     include:
-      - master
+      - "master"
 
 pr: none
 
 variables:
   # The Umbraco Cloud project. Its ID isn't a secret.
   - name: UMBRACO_CLOUD_PROJECT_ID
-    value: "d240bde0-6b87-459b-9c85-56d2c5358678"
+    value: "7cf68425-243c-41c9-8c31-efb18ab2da48"
   # The version of the Umbraco CLI that wrote this file. Change it to upgrade the CLI.
   - name: UMBRACO_CLI_VERSION
     value: "0.2.0"
