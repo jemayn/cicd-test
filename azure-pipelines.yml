@@ -7,7 +7,7 @@ trigger:
   batch: true
   branches:
     include:
-      - main
+      - master
 
 pr: none
 
@@ -17,7 +17,7 @@ variables:
     value: "d240bde0-6b87-459b-9c85-56d2c5358678"
   # The version of the Umbraco CLI that wrote this file. Change it to upgrade the CLI.
   - name: UMBRACO_CLI_VERSION
-    value: "0.2.1-alpha.26"
+    value: "0.2.0"
 
 pool:
   vmImage: ubuntu-latest
