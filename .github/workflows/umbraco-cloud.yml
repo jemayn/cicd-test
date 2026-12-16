@@ -22,6 +22,8 @@ env:
   UMBRACO_CLOUD_PROJECT_ID: "7cf68425-243c-41c9-8c31-efb18ab2da48"
   # The version of the Umbraco CLI that wrote this file. Change it to upgrade the CLI.
   UMBRACO_CLI_VERSION: "0.2.0"
+  # The dev stamp of Umbraco Cloud; leave it out for production
+  UMBRACO_CLOUD_API_URL: ${{ secrets.UMBRACO_CLOUD_API_URL }}
 
 defaults:
   run:
